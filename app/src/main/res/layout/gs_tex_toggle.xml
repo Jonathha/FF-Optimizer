@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.ui.zayon.ZyBox
+    android:paddingTop="9.0dip"
+    android:paddingBottom="9.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="12.0dip"
+    android:paddingEnd="12.0dip"
+    app:zyBg="@color/zy_white_04"
+    app:zyBorderColor="@color/zy_white_08"
+    app:zyBorderWidth="1.0dip"
+    app:zyRadius="14.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="24.0dip">
+            <com.example.ui.zayon.ZyTextView
+                android:textSize="12.0sp"
+                android:textColor="@color/zy_text_hi"
+                android:ellipsize="end"
+                android:id="@id/tx_toggle_title"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_weight="1.0"
+                android:fontFamily="@font/chakra_petch_semibold" />
+            <FrameLayout
+                android:id="@id/tx_toggle_slot"
+                android:layout_width="40.0dip"
+                android:layout_height="24.0dip"
+                android:layout_marginStart="8.0dip" />
+        </LinearLayout>
+        <com.example.ui.zayon.ZyTextView
+            android:textSize="10.0sp"
+            android:textColor="@color/zy_text_mute"
+            android:id="@id/tx_toggle_sub"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4.0dip"
+            android:fontFamily="@font/chakra_petch_regular"
+            app:zyLineHeight="1.35" />
+    </LinearLayout>
+</com.example.ui.zayon.ZyBox>

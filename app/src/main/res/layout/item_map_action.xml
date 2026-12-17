@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.ui.zayon.ZyBox
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:zyRadius="10.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@id/map_act_icon"
+            android:layout_width="16.0dip"
+            android:layout_height="16.0dip"
+            android:importantForAccessibility="no" />
+        <com.example.ui.zayon.ZyTextView
+            android:textSize="11.5sp"
+            android:id="@id/map_act_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/chakra_petch_semibold"
+            android:layout_marginStart="5.0dip" />
+    </LinearLayout>
+</com.example.ui.zayon.ZyBox>

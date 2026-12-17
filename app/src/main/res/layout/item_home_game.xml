@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_row_press"
+    android:paddingTop="12.0dip"
+    android:paddingBottom="12.0dip"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="14.0dip"
+    android:paddingEnd="14.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.example.ui.zayon.GameIconView
+        android:id="@id/row_icon"
+        android:layout_width="40.0dip"
+        android:layout_height="40.0dip"
+        app:zyIconGradient="true"
+        app:zyIconRadius="12.0dip"
+        app:zyIconShadowBlur="12.0dip"
+        app:zyIconShadowY="4.0dip" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:layout_marginStart="12.0dip">
+        <com.example.ui.zayon.ZyTextView
+            android:textSize="15.0sp"
+            android:textColor="@color/zy_text_hi"
+            android:ellipsize="end"
+            android:id="@id/row_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:fontFamily="@font/chakra_petch_semibold" />
+        <com.example.ui.zayon.ZyTextView
+            android:textSize="12.0sp"
+            android:textColor="@color/zy_text_mute"
+            android:id="@id/row_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2.0dip"
+            android:fontFamily="@font/oxanium_medium"
+            app:zyHalfLeading="0.125" />
+    </LinearLayout>
+    <ImageView
+        android:layout_width="20.0dip"
+        android:layout_height="20.0dip"
+        android:src="@drawable/ic_chevron_right"
+        android:tint="@color/zy_text_dim"
+        android:importantForAccessibility="no"
+        android:layout_marginStart="12.0dip" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color
+            android:color="@color/zy_gs_rail_bg" />
+    </item>
+    <item
+        android:gravity="end"
+        android:width="1.0dip">
+        <color
+            android:color="@color/zy_white_06" />
+    </item>
+</layer-list>

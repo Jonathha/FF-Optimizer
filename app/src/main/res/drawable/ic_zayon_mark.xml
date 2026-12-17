@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="100.0dip"
+    android:width="100.0dip"
+    android:viewportWidth="100.0"
+    android:viewportHeight="100.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:name="blade_top"
+        android:fillColor="@color/zy_brand_ice"
+        android:pathData="M34,22L84,22L76,34L26,34Z" />
+    <path
+        android:name="blade_mid"
+        android:fillColor="@color/zy_brand_accent"
+        android:pathData="M62,40L74,40L44,62L32,62Z" />
+    <path
+        android:name="blade_bottom"
+        android:fillColor="@color/zy_brand_ice"
+        android:pathData="M14,68L64,68L56,80L6,80Z" />
+    <path
+        android:name="trail_bottom"
+        android:fillColor="@color/zy_brand_accent"
+        android:pathData="M70,68L82,68L74,80L62,80Z"
+        android:fillAlpha="0.5" />
+    <path
+        android:name="trail_top"
+        android:fillColor="@color/zy_brand_accent"
+        android:pathData="M88,22L94,22L86,34L80,34Z"
+        android:fillAlpha="0.5" />
+</vector>

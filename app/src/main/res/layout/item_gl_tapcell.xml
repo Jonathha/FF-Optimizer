@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zayon.optimize.ui.ZyBox
+    android:layout_width="0.0dip"
+    android:layout_height="92.0dip"
+    android:layout_weight="1.0"
+    app:zyBg="@color/zy_white_04"
+    app:zyBorderColor="@color/zy_white_08"
+    app:zyBorderWidth="1.0dip"
+    app:zyRadius="16.0dip"
+    app:zyShadowBlur="26.0dip"
+    app:zyShadowColor="@color/zy_accent_0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zayon.optimize.ui.ZyTextView
+        android:textSize="13.0sp"
+        android:layout_gravity="center"
+        android:id="@id/fx_cell_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:fontFamily="@font/chakra_petch_bold" />
+</com.zayon.optimize.ui.ZyBox>

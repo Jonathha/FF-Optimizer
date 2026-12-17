@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <path
+        android:fillColor="@drawable/ic_token_zayon__0"
+        android:pathData="M12,0.6a11.4,11.4 0,1 1,0 22.8a11.4,11.4 0,1 1,0 -22.8z" />
+    <path
+        android:fillColor="@drawable/ic_token_zayon__1"
+        android:pathData="M12,2.8a9.2,9.2 0,1 1,0 18.4a9.2,9.2 0,1 1,0 -18.4z" />
+    <path
+        android:pathData="M20.3,12A8.3,8.3 0,0 1,20.24,12.998M20.01,14.174A8.3,8.3 0,0 1,19.691,15.121M19.161,16.197A8.3,8.3 0,0 1,18.604,17.027M17.811,17.926A8.3,8.3 0,0 1,17.057,18.582M16.056,19.242A8.3,8.3 0,0 1,15.156,19.677M14.017,20.051A8.3,8.3 0,0 1,13.035,20.235M11.838,20.298A8.3,8.3 0,0 1,10.841,20.219M9.669,19.966A8.3,8.3 0,0 1,8.729,19.628M7.664,19.077A8.3,8.3 0,0 1,6.845,18.505M5.961,17.694A8.3,8.3 0,0 1,5.321,16.927M4.681,15.913A8.3,8.3 0,0 1,4.263,15.005M3.911,13.859A8.3,8.3 0,0 1,3.746,12.874M3.706,11.675A8.3,8.3 0,0 1,3.806,10.681M4.081,9.514A8.3,8.3 0,0 1,4.437,8.58M5.009,7.526A8.3,8.3 0,0 1,5.597,6.718M6.425,5.851A8.3,8.3 0,0 1,7.204,5.226M8.231,4.605A8.3,8.3 0,0 1,9.147,4.206M10.299,3.876A8.3,8.3 0,0 1,11.288,3.731M12.487,3.714A8.3,8.3 0,0 1,13.479,3.833M14.64,4.131A8.3,8.3 0,0 1,15.567,4.506M16.61,5.098A8.3,8.3 0,0 1,17.406,5.702M18.257,6.546A8.3,8.3 0,0 1,18.867,7.338M19.467,8.376A8.3,8.3 0,0 1,19.848,9.3M20.156,10.459A8.3,8.3 0,0 1,20.282,11.45"
+        android:strokeColor="@color/zy_brand_accent"
+        android:strokeWidth="0.5"
+        android:strokeAlpha="0.45" />
+    <path
+        android:fillColor="@color/zy_brand_ice"
+        android:pathData="M9.6,7.4L16,7.4L14.9,9.2L8.5,9.2Z" />
+    <path
+        android:fillColor="@color/zy_brand_accent"
+        android:pathData="M13.2,10.3L14.9,10.3L10.8,13.7L9.1,13.7Z" />
+    <path
+        android:fillColor="@color/zy_brand_ice"
+        android:pathData="M8,14.8L14.4,14.8L13.3,16.6L6.9,16.6Z" />
+    <path
+        android:pathData="M5.2,7.6A8,8 0,0 1,10,3.9"
+        android:strokeColor="@color/zy_white"
+        android:strokeWidth="0.9"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.7" />
+</vector>

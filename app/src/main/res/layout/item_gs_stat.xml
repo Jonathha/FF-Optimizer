@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.zayon.optimize.ui.ZyTextView
+        android:textSize="8.0sp"
+        android:textColor="@color/zy_text_dim"
+        android:id="@id/gs_stat_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/chakra_petch_regular"
+        android:letterSpacing="0.22" />
+    <com.zayon.optimize.ui.ZyTextView
+        android:textSize="13.0sp"
+        android:textColor="@color/zy_text_hi"
+        android:id="@id/gs_stat_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1.0dip"
+        android:fontFamily="@font/oxanium_bold"
+        app:zyHalfLeading="0.125" />
+</LinearLayout>

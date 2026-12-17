@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Fundo da janela igual ao fundo do app (claro/escuro): sem flash de cor entre a abertura e a primeira tela. -->
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+
+    <style name="Base.Theme.Zayon" parent="@style/Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:textColorPrimary">@color/zy_text_hi</item>
+        <item name="android:windowBackground">@color/zy_bg_root</item>
+        <item name="android:fontFamily">@font/chakra_petch_regular</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">@color/zy_accent</item>
+        <item name="colorPrimary">@color/zy_accent</item>
+    </style>
+
+    <style name="Theme.Zayon.GameSpace" parent="@style/Base.Theme.Zayon">
+        <item name="android:windowBackground">@color/zy_black</item>
+    </style>
+    <style name="Theme.Zayon.TouchTest" parent="@style/Base.Theme.Zayon">
+        <item name="android:windowBackground">@color/zy_tt_window</item>
+    </style>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/zy_brand_accent"
+        android:pathData="M12,0.6a11.4,11.4 0,1 1,0 22.8a11.4,11.4 0,1 1,0 -22.8z" />
+    <path
+        android:fillColor="@color/zy_gs_coin_face"
+        android:pathData="M12,2.8a9.2,9.2 0,1 1,0 18.4a9.2,9.2 0,1 1,0 -18.4z" />
+    <path
+        android:fillColor="@color/zy_brand_ice"
+        android:pathData="M9.6,7.4L16,7.4L14.9,9.2L8.5,9.2Z" />
+    <path
+        android:fillColor="@color/zy_brand_accent"
+        android:pathData="M13.2,10.3L14.9,10.3L10.8,13.7L9.1,13.7Z" />
+    <path
+        android:fillColor="@color/zy_brand_ice"
+        android:pathData="M8,14.8L14.4,14.8L13.3,16.6L6.9,16.6Z" />
+</vector>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.ui.zayon.gamespace.GsCardView
+    android:layout_width="240.0dip"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.example.ui.zayon.ZyBox
+        android:layout_gravity="start|center|top"
+        android:id="@id/gs_card_mode"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="22.0dip"
+        android:layout_marginTop="11.0dip"
+        android:paddingStart="9.0dip"
+        android:paddingEnd="8.0dip"
+        android:layout_marginStart="11.0dip"
+        app:zyBg="@color/zy_tx_badge_bg"
+        app:zyBorderWidth="1.0dip"
+        app:zyRadius="7.0dip">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent">
+            <com.example.ui.zayon.ZyTextView
+                android:textSize="7.0sp"
+                android:textColor="@color/zy_tx_badge_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gs_tex_mode"
+                android:singleLine="true"
+                android:fontFamily="@font/chakra_petch_regular"
+                android:letterSpacing="0.28" />
+            <View
+                android:background="@color/zy_tx_hold_bd"
+                android:layout_width="1.0dip"
+                android:layout_height="10.0dip"
+                android:layout_marginStart="6.0dip" />
+            <com.example.ui.zayon.ZyTextView
+                android:textSize="11.0sp"
+                android:id="@id/gs_card_mode_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:fontFamily="@font/oxanium_bold"
+                android:layout_marginStart="6.0dip"
+                android:letterSpacing="0.1" />
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/gs_card_mode_px"
+                android:layout_width="7.0dip"
+                android:layout_height="7.0dip"
+                android:layout_marginStart="7.0dip">
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="7.0dip"
+                    android:layout_height="3.0dip">
+                    <View
+                        android:id="@id/gs_card_mode_p0"
+                        android:layout_width="3.0dip"
+                        android:layout_height="3.0dip" />
+                    <View
+                        android:id="@id/gs_card_mode_p1"
+                        android:layout_width="3.0dip"
+                        android:layout_height="3.0dip"
+                        android:alpha="0.35"
+                        android:layout_marginStart="1.0dip" />
+                </LinearLayout>
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="7.0dip"
+                    android:layout_height="3.0dip"
+                    android:layout_marginTop="1.0dip">
+                    <View
+                        android:id="@id/gs_card_mode_p2"
+                        android:layout_width="3.0dip"
+                        android:layout_height="3.0dip"
+                        android:alpha="0.35" />
+                    <View
+                        android:id="@id/gs_card_mode_p3"
+                        android:layout_width="3.0dip"
+                        android:layout_height="3.0dip"
+                        android:layout_marginStart="1.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.example.ui.zayon.ZyTextView
+                android:textSize="10.0sp"
+                android:id="@id/gs_card_mode_res"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:alpha="0.7"
+                android:fontFamily="@font/oxanium_semibold"
+                android:layout_marginStart="6.0dip" />
+        </LinearLayout>
+    </com.example.ui.zayon.ZyBox>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:clipChildren="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="11.0dip"
+        android:layout_marginStart="13.0dip"
+        android:layout_marginEnd="13.0dip">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0">
+            <com.example.ui.zayon.ZyTextView
+                android:textSize="14.0sp"
+                android:textColor="@color/zy_text_hi"
+                android:ellipsize="end"
+                android:id="@id/gs_card_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:fontFamily="@font/chakra_petch_bold" />
+            <com.example.ui.zayon.ZyTextView
+                android:textSize="10.0sp"
+                android:textColor="@color/zy_text_mute"
+                android:id="@id/gs_card_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1.0dip"
+                android:singleLine="true"
+                android:fontFamily="@font/oxanium_medium"
+                app:zyHalfLeading="0.125" />
+        </LinearLayout>
+        <com.example.ui.zayon.ZyBox
+            android:id="@id/gs_card_badge"
+            android:layout_width="24.0dip"
+            android:layout_height="24.0dip"
+            android:layout_marginStart="8.0dip"
+            app:zyBg="@color/zy_accent_fill"
+            app:zyPill="true"
+            app:zyShadowBlur="10.0dip"
+            app:zyShadowColor="@color/zy_glow_60">
+            <ImageView
+                android:layout_gravity="center"
+                android:layout_width="16.0dip"
+                android:layout_height="16.0dip"
+                android:src="@drawable/ic_check"
+                android:tint="@color/zy_on_accent"
+                android:importantForAccessibility="no" />
+        </com.example.ui.zayon.ZyBox>
+    </LinearLayout>
+</com.example.ui.zayon.gamespace.GsCardView>

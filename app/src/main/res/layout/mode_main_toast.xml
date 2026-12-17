@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.ui.zayon.ZyBox
+    android:layout_gravity="center|top"
+    android:paddingTop="11.0dip"
+    android:paddingBottom="11.0dip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="60.0dip"
+    android:alpha="0.0"
+    android:paddingStart="17.0dip"
+    android:paddingEnd="17.0dip"
+    app:zyBg="@color/zy_toast2_bg"
+    app:zyBorderColor="@color/zy_accent_35"
+    app:zyBorderWidth="1.0dip"
+    app:zyPill="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@id/lm_toast_icon"
+            android:layout_width="18.0dip"
+            android:layout_height="18.0dip"
+            android:src="@drawable/ic_sports_esports"
+            android:tint="@color/zy_accent"
+            android:importantForAccessibility="no" />
+        <com.example.ui.zayon.ZyTextView
+            android:textSize="13.0sp"
+            android:textColor="@color/zy_text_hi"
+            android:id="@id/lm_toast_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:fontFamily="@font/chakra_petch_semibold"
+            android:layout_marginStart="8.0dip" />
+    </LinearLayout>
+</com.example.ui.zayon.ZyBox>

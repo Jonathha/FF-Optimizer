@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.ui.zayon.ZyTextView
+    android:textSize="11.0sp"
+    android:textColor="@color/zy_text_dim"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="18.0dip"
+    android:fontFamily="@font/chakra_petch_regular"
+    android:paddingStart="4.0dip"
+    android:paddingEnd="4.0dip"
+    android:letterSpacing="0.24"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

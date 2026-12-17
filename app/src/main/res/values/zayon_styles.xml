@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estilos Gf* do Zayon copiados de APP-Guarly res/values/styles.xml. -->
+<resources>
+    <style name="GfScale">
+        <item name="android:textSize">10.0sp</item>
+        <item name="android:textColor">@color/zy_text_dim</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/oxanium_medium</item>
+    </style>
+    <style name="GfSeg">
+        <item name="android:padding">3.0dip</item>
+        <item name="android:layout_width">0.0dip</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1.0</item>
+        <item name="android:layout_marginStart">12.0dip</item>
+        <item name="zyBg">@color/zy_white_04</item>
+        <item name="zyRadius">10.0dip</item>
+    </style>
+    <style name="GfSegRow">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="GfSub">
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textColor">@color/zy_text_dim</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">1.0dip</item>
+        <item name="android:fontFamily">@font/chakra_petch_regular</item>
+    </style>
+    <style name="GfTitle">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:textColor">@color/zy_text_hi</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/chakra_petch_semibold</item>
+    </style>
+    <style name="GfToggle">
+        <item name="android:layout_width">44.0dip</item>
+        <item name="android:layout_height">26.0dip</item>
+        <item name="android:layout_marginStart">12.0dip</item>
+        <item name="zyBg">@color/zy_white_06</item>
+        <item name="zyBorderColor">@color/zy_white_14</item>
+        <item name="zyBorderWidth">1.0dip</item>
+        <item name="zyPill">true</item>
+    </style>
+    <!-- GfKnob é referenciado por gs_page_gfx.xml (gf_msaa_knob, gf_fixed_knob) mas NÃO existe
+         em nenhum values*/styles.xml da reconstrução do Zayon — referência quebrada na origem.
+         Estilo vazio só para o aapt resolver a referência; o tamanho/posição do knob era
+         ajustado em código (GameSpaceGfxPage, não portado nesta passada). -->
+    <style name="GfKnob" />
+</resources>
